@@ -2,14 +2,37 @@
 
 ## log
 
-Prints to console
+Prints to command window
 
 Example: 
 ```json
-[ ["log"], "test" ]
+[ ["log"], "what to print" ]
 ```
 
-Result: 
+Example printing var/global:
+```json
+[ ["log"], ["var/global", "variablename"] ]
 ```
-test
+
+## read
+
+Reads from command window
+
+Example without prompt:
+```json
+[ ["read"], "variable" ]
+```
+
+Example with prompt:
+```json
+[ ["read"], "prompt", "variable" ]
+```
+
+## var
+
+Sets/updates a variable
+
+Example:
+```json
+[ ["var"], "variable", "content" ]
 ```
